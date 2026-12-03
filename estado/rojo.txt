@@ -1,0 +1,1 @@
+fila protegida LG07 cambia de sentido, se debilita, se retira o entra en protección en f5e5eabb80a1 sin aprobación del operador en aprobaciones.tsv del testigo (si la apruebas, añade la línea «LG07 6541945fc17f8fe33fd8bc6db10927f9»)
